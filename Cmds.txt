@@ -1,0 +1,5 @@
+token cmd if error come while push your code on git hub use this cmd
+
+cmd = git remote set-url origin https://ghp_fI3BAVKinOECyJuHYw7J1shwOqX1pR4aub
+
+	
